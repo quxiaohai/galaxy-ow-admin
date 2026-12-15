@@ -1,0 +1,665 @@
+@charset "UTF-8";
+@import "reset";
+@import "iconfont";
+@import "./iconfont/icon";
+@import "sprites";
+@import "static";
+
+.scrolling {
+    @extend %scrolling;
+}
+
+.flex { // 并排
+    @extend %flex;
+}
+
+.flex-center { // 水平垂直居中
+    @extend %flex-center;
+}
+
+.flex-left { // 垂直居中-靠左
+    @extend %flex-left;
+}
+
+.flex-right { // 垂直居中-靠右
+    @extend %flex-right;
+}
+
+.flex-top { // 并排-靠上
+    @extend %flex-top;
+}
+
+.flex-bottom { // 并排-靠下
+    @extend %flex-bottom;
+}
+
+.flex-between { // 垂直居中-靠两边
+    @extend %flex-between;
+}
+
+.flex-between-top { // 向上-靠两边
+    @extend %flex-between-top;
+}
+
+.flex-around { // 垂直居中-靠两边留自身一半空间
+    @extend %flex-around;
+}
+
+.flex-center-col { //上下排-垂直居中
+    @extend %flex-center-col;
+}
+
+.flex-1 { // 占据分数
+    flex: 1;
+}
+
+.flex-2 { // 占据分数
+    flex: 2;
+}
+
+.flex-3 { // 占据分数
+    flex: 3;
+}
+
+.bd-t {
+    @extend %bd-t;
+}
+
+.bd-l {
+    @extend %bd-l;
+}
+
+.bd-b {
+    @extend %bd-b;
+}
+
+.bd-r {
+    @extend %bd-r;
+}
+
+.bd-all {
+    @extend %border;
+}
+
+.hide {
+    display: none;
+}
+
+// 全局hover效果
+._hover, ._hover-left {
+    position: relative;
+
+    &:hover {
+        &:after {
+            display: block;
+        }
+    }
+
+    &:after {
+        display: none;
+        content: attr(data-hover);
+        line-height: 18px;
+        font-size: 12px;
+        top: 120%;
+        padding: 0 5px;
+        @include left_center;
+        color: $blue;
+        background: rgba($blue, 0.2);
+        border: 1px solid rgba($blue, 0.8);
+        border-radius: 4px;
+        white-space: pre;
+        z-index: 99999;
+    }
+}
+
+._hover-left {
+    &:after {
+        left: 0;
+        transform: translateX(0);
+    }
+}
+
+.win-os {
+    ::-webkit-scrollbar {
+        width: 6px;
+        height: 6px;
+        background-color: $c1;
+    }
+
+    ::-webkit-scrollbar-thumb {
+        background-color: rgba($c0, 0.219);
+        border-radius: 3px;
+    }
+
+    .ant-table {
+        ::-webkit-scrollbar {
+            width: 17px !important;
+            height: 6px;
+            background-color: $c1;
+        }
+    }
+}
+
+
+// 给.content隐藏滚动条
+.hide-scroll-bar, .ant-table-fixed-header .ant-table-scroll .ant-table-header {
+    &::-webkit-scrollbar, ::-webkit-scrollbar {
+        width: 0 !important;
+        display: none;
+    }
+}
+
+.page-search-box {
+    background-color: $c1;
+    padding: 8px;
+
+    .u-input, .u-select {
+        width: 170px;
+    }
+
+    & ~ .page-table-box {
+        margin-top: 8px;
+    }
+
+    .btn-group {
+        padding-top: 4px;
+    }
+
+    .ant-btn {
+        margin-left: 10px;
+    }
+
+    .ant-form {
+        flex: 1;
+    }
+
+    .form-box {
+        height: 40px;
+        overflow: hidden;
+        @include transition(height 0.3s);
+    }
+
+    .more {
+        width: 80px;
+        color: $blue;
+        cursor: pointer;
+        margin-top: 14px;
+
+        &:hover {
+            color: rgba($blue, 0.8);
+        }
+
+        &.on {
+            .iconfont {
+                @include rotate(180deg);
+            }
+        }
+
+        .iconfont {
+            margin-left: 2px;
+            font-size: $fs12;
+            @include transition(all 0.3s);
+        }
+    }
+}
+
+.page-table-box {
+    background-color: $c1;
+    padding: 8px 8px 0;
+
+    .btn-group {
+        .ant-btn {
+            margin-right: 10px;
+            margin-bottom: 8px;
+        }
+
+        .ant-radio-group {
+            margin-right: 10px;
+            margin-bottom: 8px;
+        }
+    }
+}
+
+._link {
+    color: $blue;
+    cursor: pointer;
+
+    &:hover {
+        color: $blue;
+        text-decoration: underline;
+    }
+}
+
+._reset {
+    margin-left: 10px;
+}
+
+._drawer {
+    ._cols2 {
+        width: 100%;
+
+        .ant-form-item {
+            width: 48%;
+
+            .ant-col {
+                width: 235px;
+            }
+        }
+
+        .text-item {
+            .text {
+                width: 270px;
+            }
+        }
+    }
+
+
+    ._cols1 {
+        width: 100%;
+
+        .ant-form-item {
+            width: 100%;
+
+            .ant-col {
+                width: 620px;
+            }
+        }
+
+        .text-item {
+            .text {
+                width: 600px;
+            }
+        }
+
+        &.small {
+            .ant-form-item {
+                width: auto;
+
+                .ant-col {
+                    width: 320px;
+                }
+            }
+        }
+    }
+}
+
+._cols, ._cols1, ._cols2, ._cols3 {
+    width: 980px;
+
+    .text-item {
+        font-size: $fs14;
+        line-height: 16px;
+        padding: 16px 0;
+        margin-right: 10px;
+
+        &:nth-child(3n) {
+            margin-right: 0;
+        }
+
+        .name {
+            color: $gray;
+            width: 80px;
+            word-break: break-word;
+
+            &.long {
+                width: 120px;
+            }
+        }
+
+        .text {
+            color: $gray-dark;
+            font-weight: 500;
+            word-break: break-all;
+            width: 240px;
+
+            &.rich img {
+                max-width: 100% !important;
+            }
+        }
+    }
+
+    &.small {
+        .ant-form-item {
+            width: auto;
+
+            .ant-col {
+                width: 450px;
+            }
+        }
+    }
+
+    .ant-form-item {
+        width: 440px;
+        display: flex;
+
+        .ant-col {
+            width: 310px;
+        }
+
+        &.hide-required-mark {
+            .ant-form-item-label {
+                > label {
+                    &:before {
+                        display: none;
+                    }
+                }
+            }
+        }
+
+        &.required-mark {
+            .ant-form-item-label {
+                > label {
+                    &:before {
+                        position: absolute;
+                        left: 0;
+                        top: 4px;
+                        content: '*';
+                        display: inline-block;
+                        margin-right: 4px;
+                        color: $red;
+                        font-size: 14px;
+                        line-height: 1;
+                    }
+                }
+            }
+        }
+
+        .ant-form-item-label {
+            width: 120px !important;
+
+            > label {
+                color: $gray;
+                padding-left: 14px;
+
+                &:before {
+                    position: absolute;
+                    left: 0;
+                    top: 4px;
+                }
+            }
+        }
+    }
+
+    .textarea-box {
+        position: relative;
+
+        .ant-col {
+            .ant-form-item-control {
+                line-height: 0;
+            }
+        }
+
+        .text-num {
+            font-size: 12px;
+            color: $gray;
+            position: absolute;
+            right: 4px;
+            bottom: 5px;
+            background-color: rgba($c1, 0.8);
+            line-height: 14px;
+        }
+    }
+
+    .ant-input-number {
+        width: 100%;
+    }
+
+}
+
+._cols1 {
+    .ant-form-item {
+        width: 100%;
+
+        .ant-col {
+            width: 850px;
+        }
+    }
+
+    .text-item {
+        .text {
+            width: 900px;
+        }
+    }
+}
+
+._cols3, ._cols {
+    .ant-form-item {
+        width: 33%;
+        margin-right: 15px;
+
+        .ant-col {
+            width: 193px;
+        }
+    }
+
+    .text-item {
+        .text {
+            width: 240px;
+        }
+    }
+}
+
+._cols {
+    @include flex-wrap;
+}
+
+.form-desc {
+    color: $gray-light;
+    font-size: 12px;
+    line-height: 14px;
+}
+
+.br-pre {
+    white-space: pre-wrap;
+    word-break: break-all;
+}
+
+.pointer {
+    cursor: pointer;
+}
+
+.m-lazy-image {
+    background: url("assets/images/default-cover.svg") center no-repeat $gray-light;
+
+    &.user-cover {
+        background: url("assets/images/default-user.svg") center no-repeat $gray-light;
+        background-size: 100%;
+    }
+
+    background-size: 100%;
+}
+
+/*******
+ *重置一些样式
+ ******/
+.ql-toolbar {
+    line-height: 0;
+    border-bottom: none !important;
+}
+
+.ant-modal-header {
+    border-bottom: 0 none;
+}
+
+.ant-modal-footer {
+    border-top: 0 none;
+}
+
+.ant-drawer-body {
+    padding-top: 0 !important;
+    padding-bottom: 0 !important;
+}
+
+.ant-table-middle > .ant-table-content {
+    & > .ant-table-header > table > .ant-table-thead > tr > th,
+    & > .ant-table-body > table > .ant-table-thead > tr > th,
+    & > .ant-table-scroll > .ant-table-header > table > .ant-table-thead > tr > th,
+    & > .ant-table-scroll > .ant-table-body > table > .ant-table-thead > tr > th,
+    & > .ant-table-fixed-left > .ant-table-header > table > .ant-table-thead > tr > th,
+    & > .ant-table-fixed-right > .ant-table-header > table > .ant-table-thead > tr > th,
+    & > .ant-table-fixed-left > .ant-table-body-outer > .ant-table-body-inner > table > .ant-table-thead > tr > th,
+    & > .ant-table-fixed-right > .ant-table-body-outer > .ant-table-body-inner > table > .ant-table-thead > tr > th,
+    & > .ant-table-header > table > .ant-table-tbody > tr > td,
+    & > .ant-table-body > table > .ant-table-tbody > tr > td,
+    & > .ant-table-scroll > .ant-table-header > table > .ant-table-tbody > tr > td,
+    & > .ant-table-scroll > .ant-table-body > table > .ant-table-tbody > tr > td,
+    & > .ant-table-fixed-left > .ant-table-header > table > .ant-table-tbody > tr > td,
+    & > .ant-table-fixed-right > .ant-table-header > table > .ant-table-tbody > tr > td,
+    & > .ant-table-fixed-left > .ant-table-body-outer > .ant-table-body-inner > table > .ant-table-tbody > tr > td,
+    & > .ant-table-fixed-right > .ant-table-body-outer > .ant-table-body-inner > table > .ant-table-tbody > tr > td {
+        padding: 7px 8px;
+    }
+}
+
+//.ant-table-body {
+//    overflow: auto !important;u-select
+//}
+
+/************
+ * 售后迁移样式
+ */
+.after-sales-title {
+    position: relative;
+    margin-bottom: 24px;
+    border-bottom: 1px solid #eee;
+    padding-left: 6px;
+    padding-bottom: 18px;
+    color: #555;
+    font-size: 16px;
+    font-weight: 600;
+
+    &:before {
+        content: "";
+        position: absolute;
+        left: 0;
+        top: 3px;
+        width: 3px;
+        height: 13px;
+        border-radius: 2px;
+        background: #1890FF;
+    }
+}
+
+.after-sales-select {
+    width: 200px;
+}
+
+/******************
+*初始化富文本编辑器样式
+*/
+.w-e-text-container {
+    em, i {
+        font-weight: normal;
+        font-style: italic;
+    }
+
+    strong em, b {
+        font-weight: bold;
+    }
+
+    u {
+        text-decoration: underline;
+    }
+
+    s {
+        text-decoration: line-through;
+    }
+}
+
+/************
+ * ant design vue 多选滑动样式
+ */
+.maxlength-select.ant-select-enabled {
+    .ant-select-selection__choice__content {
+        max-width: 70px !important;
+    }
+
+}
+
+.hidden-require-mask .ant-form-item-required::before {
+    display: none;
+}
+
+/********************** 自定义表格 扩展开始 **********************/
+// 自定义表格
+.nl-normal-table {
+    table {
+        width: 100%;
+        -webkit-border-horizontal-spacing: 0;
+        -webkit-border-vertical-spacing: 0;
+        border-right-width: 0;
+        border-bottom-width: 0;
+        table-layout: fixed;
+        border-collapse: separate;
+        display: table;
+        border-top: 1px solid #d8d8d8;
+        border-left: 1px solid #d8d8d8;
+
+        &,
+        * {
+            box-sizing: border-box;
+            font-size: 12px;
+        }
+
+        &.bg-gray {
+            tr {
+                background-color: #fcfcfc;
+            }
+        }
+
+        tr {
+            display: table-row;
+            vertical-align: inherit;
+            border-color: inherit;
+        }
+
+        tr td,
+        thead th {
+            position: relative;
+            text-overflow: ellipsis;
+            border-right: 1px solid #d8d8d8;
+            border-bottom: 1px solid #d8d8d8;
+            padding: 10px;
+            text-align: center;
+            vertical-align: middle;
+            color: #000;
+
+            &.title {
+                background-color: #fafafa;
+            }
+        }
+
+        caption {
+            padding: 10px;
+            border-right: 1px solid #d8d8d8;
+            border-left: 1px solid #d8d8d8;
+            border-top: 1px solid rgb(143, 54, 54);
+        }
+
+        tr.left td {
+            text-align: left;
+            text-indent: 10px;
+        }
+
+        td.left {
+            text-align: left;
+            text-indent: 10px;
+        }
+    }
+}
+
+/********************** 自定义表格 扩展结束 **********************/
+.w-e-full-screen-editor, .w-e-text {
+
+    a {
+        color: $blue;
+    }
+}
+
+.ant-menu:not(.ant-menu-horizontal) .ant-menu-item-selected,
+.ant-table-thead > tr.ant-table-row-hover:not(.ant-table-expanded-row):not(.ant-table-row-selected) > td,
+.ant-table-tbody > tr.ant-table-row-hover:not(.ant-table-expanded-row):not(.ant-table-row-selected) > td,
+.ant-table-thead > tr:hover:not(.ant-table-expanded-row):not(.ant-table-row-selected) > td,
+.ant-table-tbody > tr:hover:not(.ant-table-expanded-row):not(.ant-table-row-selected) > td {
+    background-color: rgba($blue, 0.1) !important;
+}

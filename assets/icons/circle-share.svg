@@ -1,0 +1,10 @@
+<svg width="60" height="60" viewBox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g filter="url(#filter0_d_4397_60110)">
+<path d="M8 2C4.688 2 2 4.688 2 8C2 11.312 4.688 14 8 14C11.312 14 14 11.312 14 8C14 4.688 11.312 2 8 2ZM10.784 7.796L8.702 9.59C8.288 9.896 8.252 9.428 8.252 9.428V8.612C6.134 7.952 5.27 10.58 5.27 10.58C5.192 10.724 5.144 10.58 5.144 10.58C4.328 6.638 8.252 6.446 8.252 6.446V5.564C8.33 5.198 8.636 5.42 8.636 5.42L10.754 7.232C11.216 7.55 10.784 7.796 10.784 7.796Z" fill="#EB5400"/>
+</g>
+<defs>
+<filter id="filter0_d_4397_60110" x="0" y="0" width="20" height="20" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+<feBlend mode="normal" in="SourceGraphic" in2="effect1_dropShadow_4397_60110" result="shape"/>
+</filter>
+</defs>
+</svg>

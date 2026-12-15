@@ -1,0 +1,120 @@
+@font-face {
+  font-family: "iconfont"; /* Project id 5234373 */
+  src: url('iconfont.woff2?t=1792460440387') format('woff2'),
+       url('iconfont.woff?t=1792460440387') format('woff'),
+       url('iconfont.ttf?t=1792460440387') format('truetype');
+}
+.phone-preview {
+    .iconfont {
+        font-family: "iconfont" !important;
+        font-size: 16px;
+        font-style: normal;
+        -webkit-font-smoothing: antialiased;
+        -moz-osx-font-smoothing: grayscale;
+    }
+
+    .icon-email:before {
+        content: "\e799";
+    }
+
+    .icon-location:before {
+        content: "\e79a";
+    }
+
+    .icon-contact:before {
+        content: "\e79b";
+    }
+
+    .icon-mission:before {
+        content: "\e796";
+    }
+
+    .icon-idea:before {
+        content: "\e797";
+    }
+
+    .icon-heart:before {
+        content: "\e798";
+    }
+
+    .icon-scroll-top:before {
+        content: "\e795";
+    }
+
+    .icon-plus:before {
+        content: "\e794";
+    }
+
+    .icon-arrow-top:before {
+        content: "\e751";
+    }
+
+    .icon-douyin:before {
+        content: "\e790";
+    }
+
+    .icon-wechat:before {
+        content: "\e791";
+    }
+
+    .icon-weibo:before {
+        content: "\e792";
+    }
+
+    .icon-redbook:before {
+        content: "\e793";
+    }
+
+    .icon-yozma:before {
+        content: "\e78d";
+    }
+
+    .icon-heybike:before {
+        content: "\e78e";
+    }
+
+    .icon-jasion:before {
+        content: "\e78f";
+    }
+
+    .icon-date:before {
+        content: "\e78c";
+    }
+
+    .icon-global:before {
+        content: "\e788";
+    }
+
+    .icon-cycling:before {
+        content: "\e789";
+    }
+
+    .icon-user:before {
+        content: "\e78a";
+    }
+
+    .icon-network:before {
+        content: "\e78b";
+    }
+
+    .icon-circle-right:before {
+        content: "\e787";
+    }
+
+    .icon-arrow-right:before {
+        content: "\e786";
+    }
+
+    .icon-arrow-down:before {
+        content: "\e785";
+    }
+
+    .icon-arrow-left:before {
+        content: "\e783";
+    }
+
+    .icon-logo:before {
+        content: "\e782";
+    }
+
+}

@@ -1,0 +1,123 @@
+@charset "UTF-8";
+$c0: #000000;
+$c1: #ffffff;
+$black: #000000;
+$white: #ffffff;
+// $black-j4: #000000;
+
+/**
+* -------------------------------------------
+* 定义主题颜色theme-color颜色
+* -------------------------------------------
+*/
+
+$theme-color: linear-gradient(90deg, #3A97D9 0%, #79ECCF 100%);
+
+$blue: #226FF5;
+
+$blue-gradient-start: #49A0FE;
+
+$blue-gradient-end: #166FFF;
+
+$purple: #683DF5;
+
+$purple-gradient-start: #683DF5;
+
+$purple-gradient-end: #A35DFF;
+
+$purple-light: #D0C3FA;
+
+$red: #ED4448;
+
+$red-gradient-start: #FF760F;
+
+$red-gradient-end: #FD3A3A;
+
+$orange: #ff752d;
+
+$orange-dark: #FF8647;
+
+$orange-light: #FFF5F0;
+
+$yellow-gradient-start: #FFC32E;
+
+$yellow-gradient-end: #FDAF3A;
+
+$green: #19ea6a;
+
+$white-simple: #F9FAFE;
+
+$white-light: #EEEEEE;
+
+$white-dark: #CCCCCC;
+
+$gray: #888888;
+
+$gray-dark: #414141;
+
+$gray-light: #f7f7f7;
+
+$gray-simple: #666666;
+
+$input-disabled: #F5F5F7;
+
+$page-gray: #f4f4f4;
+
+$gray-disabled: #F7F7F7;
+
+$footer-bg: #FAFAFA;
+
+$footer-bg-black: #181818;
+
+$page-bg: #E5EAF1;
+
+$drop-bg: #A4A7AE;
+
+$gray-text: #808080;
+
+/**
+* -------------------------------------------
+* 定义字体大小 函数
+* -------------------------------------------
+*/
+
+@function fs($v) {
+    @return $v + px;
+}
+
+$fs8: 8px;
+$fs10: 10px;
+$fs12: 12px;
+$fs13: 13px;
+$fs14: 14px;
+$fs16: 16px;
+$fs18: 18px;
+$fs20: 20px;
+$fs22: 22px;
+$fs24: 24px;
+$fs26: 26px;
+$fs28: 28px;
+$fs30: 30px;
+$fs32: 32px;
+$fs34: 34px;
+$fs36: 36px;
+$fs40: 40px;
+$fs42: 42px;
+$fs48: 48px;
+
+$fw200: 200;
+$fw300: 300;
+$fw400: 400;
+$fw500: 500;
+$fw600: 600;
+$fw700: 700;
+$fw800: 800;
+$fw900: 900;
+
+// 头部导航高度
+$navigation-bar-height: 64px;
+$navigation-bar-m-height: 100px;
+$navigation-bar-width: 1280px;
+$page-width: 1280px;
+
+@import "mixin";

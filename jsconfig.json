@@ -1,0 +1,15 @@
+{
+    "compilerOptions": {
+        "baseUrl": ".",
+        // paths根据对应项目配置的alias进行配置
+        "paths": {
+            "@/*": ["./src/*"],
+            "lib/*": ["./src/lib/*"],
+            "common/*": ["./src/common/*"],
+            "views/*": ["./src/views/*"],
+            "assets/*": ["./assets/*"]
+        }
+    },
+    "include": ["src/**/*"],
+    "exclude": ["node_modules"]
+}

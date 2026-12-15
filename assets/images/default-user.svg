@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="140" height="144" viewBox="0 0 140 144">
+    <defs>
+        <linearGradient id="prefix__b" x1="50%" x2="50%" y1="0%" y2="100%">
+            <stop offset="0%" stop-color="#F9FAFA"/>
+            <stop offset="100%" stop-color="#F1F2F4"/>
+        </linearGradient>
+        <linearGradient id="prefix__e" x1="50%" x2="50%" y1="0%" y2="100%">
+            <stop offset="0%" stop-color="#F9FAFA"/>
+            <stop offset="100%" stop-color="#F1F2F4"/>
+        </linearGradient>
+        <linearGradient id="prefix__f" x1="50%" x2="50%" y1="0%" y2="100%">
+            <stop offset="0%" stop-color="#BDBFC1"/>
+            <stop offset="100%" stop-color="#E0E1E2"/>
+        </linearGradient>
+        <linearGradient id="prefix__g" x1="50%" x2="50%" y1="0%" y2="100%">
+            <stop offset="0%" stop-color="#BDBFC1"/>
+            <stop offset="100%" stop-color="#E0E1E2"/>
+        </linearGradient>
+        <filter id="prefix__c" width="100%" height="100%" x="0%" y="0%" filterUnits="objectBoundingBox">
+            <feGaussianBlur in="SourceGraphic"/>
+        </filter>
+        <path id="prefix__a" d="M44 0c29.16 0 44 15.157 44 44.943H0l.004-.89C.298 14.857 15.131 0 44 0z"/>
+    </defs>
+    <g fill="none" fill-rule="evenodd">
+        <path fill="#DCDDE0" d="M0 0H140V143H0z"/>
+        <g transform="translate(26 98.057)">
+            <mask id="prefix__d" fill="#fff">
+                <use xlink:href="#prefix__a"/>
+            </mask>
+            <use fill="url(#prefix__b)" xlink:href="#prefix__a"/>
+            <path fill="#D7D9DD" d="M44 16.343c9.897 0 16-6.234 16-16.343s-6.103-16.343-16-16.343S28-10.109 28 0s6.103 16.343 16 16.343z" filter="url(#prefix__c)" mask="url(#prefix__d)" opacity=".05"/>
+        </g>
+        <path fill="url(#prefix__e)" d="M70 89.886c18.557 0 30-11.689 30-30.643C100 40.288 88.557 28.6 70 28.6c-18.557 0-30 11.688-30 30.643 0 18.954 11.443 30.643 30 30.643z"/>
+        <path fill="url(#prefix__f)" d="M55.07 40.867l1.892-.01c1.672-.01 3.035 1.339 3.044 3.01v.033c-.01 1.695-1.381 3.067-3.076 3.076l-1.892.01c-1.672.01-3.035-1.339-3.044-3.011v-.032c.01-1.695 1.381-3.067 3.076-3.076z" opacity=".4" transform="rotate(-15 56 43.921)"/>
+        <path fill="url(#prefix__f)" d="M83.038 40.856l1.892.01c1.695.01 3.067 1.382 3.076 3.077.009 1.672-1.34 3.035-3.012 3.043h-.032l-1.892-.01c-1.695-.009-3.067-1.38-3.076-3.076-.009-1.672 1.34-3.035 3.012-3.044h.032z" opacity=".4" transform="rotate(15 84 43.921)"/>
+        <path fill="url(#prefix__g)" d="M70 70.128c7.18 0 13-5.82 13-13s-26-7.18-26 0 5.82 13 13 13z" opacity=".6"/>
+    </g>
+</svg>

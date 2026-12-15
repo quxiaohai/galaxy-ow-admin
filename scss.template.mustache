@@ -1,0 +1,70 @@
+//随机数字
+@function parse-random($value) {
+@return round(random() * $value);
+}
+$randomId: parse-random(1000000);
+
+$spriteSrc: '~assets/images/sprites/sprite.png?v=#{$randomId}';
+$dpr: 1;
+
+$spriteWidth: {{spritesheet.width}}px;
+$spriteHeight: {{spritesheet.height}}px;
+{{#items}}
+  ${{name}}: {{px.offset_x}} {{px.offset_y}} {{px.width}} {{px.height}};
+{{/items}}
+
+@function strip-units($number){
+  @return $number / ($number * 0 + 1);
+}
+
+@function format-zero($number){
+  @if $number == 0 {
+    @return 1;
+  }@else{
+    @return $number;
+  }
+}
+
+@mixin sprite-width($sprite, $precision) {
+  @if $precision {
+    width: nth($sprite, 3) / $dpr;
+  }@else{
+    width: (nth($sprite, 3) + 2px) / $dpr;
+  }
+}
+
+@mixin sprite-height($sprite, $precision) {
+  @if $precision {
+    height: nth($sprite, 4) / $dpr;
+  }@else{
+    height: (nth($sprite, 4) + 2px) / $dpr;
+  }
+}
+
+@mixin sprite-position($sprite, $precision) {
+  @if $precision {
+    background-position: strip-units(nth($sprite, 1)) / strip-units(nth($sprite, 3) - $spriteWidth) * 100%  strip-units(nth($sprite, 2)) / format-zero(strip-units(nth($sprite, 4) - $spriteHeight)) * 100%;
+  }@else{
+    background-position: strip-units(nth($sprite, 1)) / strip-units(nth($sprite, 3) + 1 - $spriteWidth) * 100%  strip-units(nth($sprite, 2)) / format-zero(strip-units(nth($sprite, 4) + 1 - $spriteHeight)) * 100%;
+  }
+}
+
+@mixin sprite($sprite, $precision) {
+  @include sprite-position($sprite, $precision);
+  @include sprite-width($sprite, $precision);
+  @include sprite-height($sprite, $precision);
+}
+
+%common-sprite{
+  background-image: url('#{$spriteSrc}');
+  background-repeat: no-repeat;
+  background-size: $spriteWidth / $dpr $spriteHeight / $dpr;
+  display: inline-block;
+}
+
+{{#items}}
+  .icon-{{name}} {
+    @extend %common-sprite;
+    @include sprite(${{name}}, false);
+  }
+{{/items}}

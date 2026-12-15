@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="20px" height="20px" viewBox="0 0 20 20" version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+    <title>icon/服务类型/未选中/换货</title>
+    <defs>
+        <filter id="filter-1">
+            <feColorMatrix in="SourceGraphic" type="matrix" values="0 0 0 0 0.850980 0 0 0 0 0.850980 0 0 0 0 0.850980 0 0 0 1.000000 0"></feColorMatrix>
+        </filter>
+    </defs>
+    <g id="控件" stroke="none" stroke-width="1" fill="none" fill-rule="evenodd">
+        <g id="icon/服务类型/未选中/换货">
+            <g filter="url(#filter-1)" id="xialajiantou备份-2">
+                <g></g>
+            </g>
+            <g id="编组-9">
+                <rect id="矩形备份-2" fill="#7F7F7F" opacity="0" x="0" y="0" width="20" height="20"></rect>
+                <g id="编组-4备份-8" transform="translate(0.666667, 0.333333)" stroke="#5B5B5B" stroke-width="1.33333333">
+                    <rect id="矩形" x="0.666666667" y="2.03355329" width="17.3333333" height="16" rx="2.66666667"></rect>
+                    <rect id="矩形" fill="#EEF1F4" x="5.66666667" y="0.666666667" width="7.33333333" height="2.66666667" rx="1.33333333"></rect>
+                    <line x1="5.7816253" y1="12.5566409" x2="12.8850414" y2="12.5566409" id="路径-5" stroke-linecap="round" stroke-linejoin="round"></line>
+                    <polyline id="路径-6" stroke-linecap="round" stroke-linejoin="round" points="12.8850414 9.52179235 5.7816253 9.52179235 7.61228144 7.51046563"></polyline>
+                </g>
+            </g>
+        </g>
+    </g>
+</svg>

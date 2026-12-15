@@ -1,0 +1,86 @@
+//随机数字
+@function parse-random($value) {
+@return round(random() * $value);
+}
+$randomId: parse-random(1000000);
+
+$spriteSrc: 'assets/images/sprites/sprite.png?v=#{$randomId}';
+$dpr: 1;
+
+$spriteWidth: 136px;
+$spriteHeight: 136px;
+  $amex: 0px 0px 64px 40px;
+  $jcb: -72px 0px 64px 40px;
+  $maestro: 0px -48px 64px 40px;
+  $mastercard: -72px -48px 64px 40px;
+  $visa: 0px -96px 64px 40px;
+
+@function strip-units($number){
+  @return $number / ($number * 0 + 1);
+}
+
+@function format-zero($number){
+  @if $number == 0 {
+    @return 1;
+  }@else{
+    @return $number;
+  }
+}
+
+@mixin sprite-width($sprite, $precision) {
+  @if $precision {
+    width: nth($sprite, 3) / $dpr;
+  }@else{
+    width: (nth($sprite, 3) + 2px) / $dpr;
+  }
+}
+
+@mixin sprite-height($sprite, $precision) {
+  @if $precision {
+    height: nth($sprite, 4) / $dpr;
+  }@else{
+    height: (nth($sprite, 4) + 2px) / $dpr;
+  }
+}
+
+@mixin sprite-position($sprite, $precision) {
+  @if $precision {
+    background-position: strip-units(nth($sprite, 1)) / strip-units(nth($sprite, 3) - $spriteWidth) * 100%  strip-units(nth($sprite, 2)) / format-zero(strip-units(nth($sprite, 4) - $spriteHeight)) * 100%;
+  }@else{
+    background-position: strip-units(nth($sprite, 1)) / strip-units(nth($sprite, 3) + 1 - $spriteWidth) * 100%  strip-units(nth($sprite, 2)) / format-zero(strip-units(nth($sprite, 4) + 1 - $spriteHeight)) * 100%;
+  }
+}
+
+@mixin sprite($sprite, $precision) {
+  @include sprite-position($sprite, $precision);
+  @include sprite-width($sprite, $precision);
+  @include sprite-height($sprite, $precision);
+}
+
+%common-sprite{
+  background-image: url('#{$spriteSrc}');
+  background-repeat: no-repeat;
+  background-size: $spriteWidth / $dpr $spriteHeight / $dpr;
+  display: inline-block;
+}
+
+  .icon-amex {
+    @extend %common-sprite;
+    @include sprite($amex, false);
+  }
+  .icon-jcb {
+    @extend %common-sprite;
+    @include sprite($jcb, false);
+  }
+  .icon-maestro {
+    @extend %common-sprite;
+    @include sprite($maestro, false);
+  }
+  .icon-mastercard {
+    @extend %common-sprite;
+    @include sprite($mastercard, false);
+  }
+  .icon-visa {
+    @extend %common-sprite;
+    @include sprite($visa, false);
+  }

@@ -1,0 +1,14 @@
+@font-face {
+  font-family: "{{fontname}}";
+  src: url('{{cssPath}}{{fontname}}.ttf?t={{timestamp}}') format('truetype'); /* iOS 4.1- */
+}
+
+.iconfont {
+  font-family: '{{fontname}}' !important;
+  font-style:normal;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+{{cssString}}
+{{cssToVars}}

@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="20px" height="20px" viewBox="0 0 20 20" version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+    <title>icon/服务类型/选中/补发</title>
+    <g id="控件" stroke="none" stroke-width="1" fill="none" fill-rule="evenodd">
+        <g id="icon/服务类型/选中/补发">
+            <g id="xialajiantou备份-2"></g>
+            <g id="编组-6">
+                <rect id="矩形备份-4" fill="#7F7F7F" opacity="0" x="0" y="0" width="20" height="19.3548387"></rect>
+                <g id="编组-43备份" transform="translate(0.648212, 0.967742)" stroke="#FFFFFF" stroke-width="1.33333333">
+                    <rect id="矩形" x="0.666666667" y="1.98946017" width="17.3333333" height="15.4408602" rx="2.66666667"></rect>
+                    <rect id="矩形" fill="#1890FF" x="5.66666667" y="0.666666667" width="7.33333333" height="2.53763441" rx="1.2688172"></rect>
+                    <line x1="5.7816253" y1="10.3290048" x2="12.8850414" y2="10.3290048" id="路径-5" stroke-linecap="round" stroke-linejoin="round"></line>
+                    <line x1="5.89619653" y1="10.3290048" x2="12.7704701" y2="10.3290048" id="路径-5" stroke-linecap="round" stroke-linejoin="round" transform="translate(9.333333, 10.329005) rotate(90.000000) translate(-9.333333, -10.329005) "></line>
+                </g>
+            </g>
+        </g>
+    </g>
+</svg>

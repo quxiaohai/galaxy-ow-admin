@@ -1,0 +1,111 @@
+c
+<template>
+    <loading :visible="!list.length" class="template-15-box" :style="contentStyle">
+        <div class="page-width">
+            <div class="title-wrap flex-left">
+                <div class="title title-xl">{{ panel.title }}</div>
+            </div>
+            <div class="media-items">
+                <div class="media-item flex-center" v-for="item in list" :key="item.id">
+                    <lazy-image :src="item.icon" />
+                </div>
+            </div>
+        </div>
+    </loading>
+</template>
+
+<script>
+import loading from 'common/components/loading';
+export default {
+    name: 'template-15',
+    props: {
+        list: {
+            type: Array,
+            default() {
+                return [];
+            }
+        },
+        panel: {
+            type: Object,
+            default() {
+                return {};
+            }
+        }
+    },
+    components: { loading },
+    data() {
+        return {};
+    },
+    watch: {
+        list: {
+            handler(v) {
+                this.questionList =
+                    v?.map((item, index) => ({
+                        ...item,
+                        more: index === 0
+                    })) || [];
+            },
+            immediate: true,
+            deep: true
+        }
+    },
+    computed: {
+        contentStyle() {
+            return {
+                backgroundColor: this.panel.backgroundColor
+            };
+        }
+    },
+    methods: {}
+};
+</script>
+
+<style lang="scss" scoped>
+@import 'common/style/device-static';
+
+.template-15-box {
+    padding-top: 70px;
+
+    .media-items {
+        align-items: stretch;
+        gap: 25px;
+        display: grid;
+        grid-template-columns: repeat(3, 1fr);
+        margin-top: 32px;
+
+        .media-item {
+            height: 300px;
+            max-width: 410px;
+            background: $gray-light;
+
+            .image {
+                width: auto;
+                height: auto;
+                object-fit: contain;
+            }
+        }
+    }
+}
+
+@media screen and (max-width: 799px) {
+    .template-15-box {
+        padding-top: 92px;
+
+        .media-items {
+            gap: 20px;
+            grid-template-columns: repeat(2, 1fr);
+            margin-top: 32px;
+
+            .media-item {
+                height: 220px;
+                max-width: 325px;
+
+                .image {
+                    max-width: 160px;
+                    max-height: 86px;
+                }
+            }
+        }
+    }
+}
+</style>

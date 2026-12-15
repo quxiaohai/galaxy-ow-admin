@@ -1,0 +1,72 @@
+@charset "UTF-8";
+
+$c0: #000000;
+$c1: #ffffff;
+
+/**
+* -------------------------------------------
+* 定义主题颜色theme-color颜色
+* -------------------------------------------
+*/
+
+$blue-summer: #0050D7;
+
+$red-light: #FF5852;
+
+$orange-pink: #FF5C2B;
+
+$blue: #3b9a9e;
+
+$blue-gradient-start: #49A0FE;
+
+$blue-gradient-end: #166FFF;
+
+$green: #6aee00;
+
+$red: #FD6D3A;
+
+$yellow: #FFC623;
+
+$white: #DBDBDB;
+
+$white-light: #EEEEEE;
+
+$white-dark: #CCCCCC;
+
+$white-simple: #F0F3F6;
+
+$gray: #666666;
+
+$gray-dark: #333333;
+
+$gray-light: #999999;
+
+$page-bg: #E5EAF1;
+
+$purple: #683DF5;
+
+$white-gray: #f5f5f7;
+/**
+* -------------------------------------------
+* 定义字体大小 函数
+* -------------------------------------------
+*/
+
+@function fs($v) {
+    @return $v + px;
+}
+
+$fs8: 8px;
+$fs10: 10px;
+$fs12: 12px;
+$fs14: 14px;
+$fs16: 16px;
+$fs18: 18px;
+$fs20: 20px;
+$fs24: 24px;
+$fs28: 28px;
+$fs30: 26px;
+
+// 头部导航高度
+$navigation-bar-height: 56px;
+$navigation-bar-width: 1200px;
