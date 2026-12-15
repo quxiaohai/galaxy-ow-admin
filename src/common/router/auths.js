@@ -72,14 +72,6 @@ export default [
         component: () => import('views/station/page-layout/setting/index/index.vue')
     },
     {
-        name: '配置页面-商品列表',
-        meta: {
-            bread: [{ label: '页面管理', path: '/station/page-layout' }, { label: '配置页面-商品列表' }]
-        },
-        path: '/station/page-layout/setting/product-list/:id',
-        component: () => import('views/station/page-layout/setting/product-list/index.vue')
-    },
-    {
         name: '页面配置',
         meta: {
             bread: [{ label: '页面管理', path: '/station/page-layout' }, { label: '页面配置' }]
