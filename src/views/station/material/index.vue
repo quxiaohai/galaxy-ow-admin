@@ -1,6 +1,6 @@
 <template>
-    <div class="m-views-content-problem">
-        <app-content/>
+    <div class="m-views-order-list">
+        <app-content />
     </div>
 </template>
 
@@ -8,13 +8,11 @@
 import appContent from './content';
 
 export default {
-    name: 'content-problem',
+    name: 'station-material',
     components: {
         appContent
     }
 };
 </script>
 
-<style scoped>
-
-</style>
+<style scoped></style>

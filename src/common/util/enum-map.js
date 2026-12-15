@@ -34,7 +34,7 @@ export const LIST_TO_MAP_OBJ = function (list, key = 'id') {
     });
     return map;
 };
-
+export const APPLET_ID_MAP = {};
 /********
  * @国家
  */
