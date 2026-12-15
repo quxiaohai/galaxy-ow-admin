@@ -64,14 +64,6 @@ export default [
         component: () => import('views/station/page-layout/add/index.vue')
     },
     {
-        name: '配置页面-首页',
-        meta: {
-            bread: [{ label: '页面管理', icon: 'chrome', path: '/station/page-layout' }, { label: '配置页面-首页' }]
-        },
-        path: '/station/page-layout/setting/index/:id',
-        component: () => import('views/station/page-layout/setting/index/index.vue')
-    },
-    {
         name: '页面配置',
         meta: {
             bread: [{ label: '页面管理', path: '/station/page-layout' }, { label: '页面配置' }]
